@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Maltese</title>
+<meta name="claude:search" content="A beginner Maltese language learning app that starts from scratch. Learners work through 24 units of flashcards and quizzes, from the alphabet and greetings to verbs, the past tense, questions and possessives, with fully written exams after every three units, a final exam, a sun-letter article drill and spaced-repetition review. A sea-blue header with a painted luzzu fishing boat, progress stats and a streak, like a Duolingo-style course. Words can be read aloud with a Maltese voice where the browser has one, such as Microsoft Edge. Works on phones, including iPhone Safari and as a home-screen app, with a copyable backup code for progress.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Malti">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0a5c8c">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1720);--ink:light-dark(#10202b,#e9f0f4);--mute:light-dark(#566673,#9fb1bd);--sea:light-dark(#0a5c8c,#083a57);--sea2:light-dark(#1478b0,#0d4d72);--red:#cf142b;--sun:#f2b705;--card:light-dark(#fff,#112532);--line:light-dark(#dfe6eb,#1f3a4b);--soft:light-dark(#fdf4dc,#1a2c1f);--ok:light-dark(#127a3e,#4fd08a);--bad:light-dark(#c0122a,#ff6b7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,-apple-system,system-ui,sans-serif;overflow-x:clip;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:900}
+button,input{font:inherit;color:inherit}
+button,input{-webkit-appearance:none;appearance:none}
+button:disabled,input:disabled{opacity:1;color:inherit;-webkit-text-fill-color:currentColor}
+button{cursor:pointer;touch-action:manipulation;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 16px;font-weight:800}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.pri{background:var(--red);border-color:var(--red);color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);color:#fff;position:relative;overflow:hidden}
+.hd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end;gap:16px;padding-top:28px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header .sub{opacity:.9;margin:8px 0 18px;max-width:34ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.st{background:rgba(255,255,255,.12);border-radius:14px;padding:8px 14px}
+.st b{display:block;font-size:26px;line-height:1.1}
+.st span{font-size:14px;opacity:.9}
+.audio{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-8px 0 22px;font-size:15px}
+.audio select,.audio button{min-height:40px;border-radius:10px;border:0;background:#fff;color:#10202b;font-weight:800;padding:6px 10px;font-size:15px}
+.audio select{-webkit-appearance:menulist;appearance:auto;max-width:220px}
+.audio .on{background:#f2b705}
+.boat{width:100%;max-height:250px;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:0}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:14px 14px 0 0;opacity:.85}
+nav a.on{background:var(--bg);color:var(--ink);opacity:1}
+@media(max-width:640px){.hd{grid-template-columns:1fr}.boat{max-height:150px;margin-top:-8px}}
+</style>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <div>
+        <h1>Tgħallem il-Malti</h1>
+        <p class="sub">Learn Maltese from scratch: sounds first, then everyday words, then the little grammar that makes it click.</p>
+        <div class="stats">
+          <div class="st"><b id="sStreak">0</b><span>day streak</span></div>
+          <div class="st"><b id="sWords">0</b><span>words learned</span></div>
+          <div class="st"><b id="sXp">0</b><span>XP</span></div>
+          <div class="st"><b id="sDue">0</b><span>due for review</span></div>
+        </div>
+        <div class="audio" id="audio" aria-live="polite"></div>
+      </div>
+      <svg class="boat" viewBox="0 0 420 250" aria-label="A painted Maltese luzzu boat on the sea" role="img">
+        <defs>
+          <clipPath id="hull"><path d="M28 128 L352 128 Q368 126 374 84 L386 80 Q390 150 334 186 Q262 208 120 202 Q52 196 28 128 Z"/></clipPath>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8fc6"/><stop offset="1" stop-color="#0a5c8c"/></linearGradient>
+        </defs>
+        <circle cx="350" cy="44" r="26" fill="#f2b705" opacity=".9"/>
+        <path d="M0 196 Q60 186 120 196 T240 196 T360 196 T420 196 V250 H0Z" fill="url(#sea)"/>
+        <ellipse cx="205" cy="208" rx="170" ry="9" fill="#06324d" opacity=".55"/>
+        <rect x="30" y="62" width="7" height="72" rx="3" fill="#cf142b"/>
+        <rect x="370" y="40" width="8" height="52" rx="3" fill="#cf142b"/>
+        <g clip-path="url(#hull)">
+          <rect x="0" y="120" width="420" height="20" fill="#f2b705"/>
+          <rect x="0" y="140" width="420" height="12" fill="#cf142b"/>
+          <rect x="0" y="152" width="420" height="10" fill="#1d9b55"/>
+          <rect x="0" y="162" width="420" height="60" fill="#1663a6"/>
+          <path d="M0 162 Q200 176 420 150 V230 H0Z" fill="#0e4d85" opacity=".55"/>
+        </g>
+        <path d="M28 128 L352 128" stroke="#fff" stroke-width="3"/>
+        <path d="M318 148 Q334 136 352 148 Q334 160 318 148Z" fill="#fff"/>
+        <circle cx="335" cy="148" r="5" fill="#10202b"/>
+        <rect x="150" y="100" width="70" height="28" rx="4" fill="#f6ecd6"/>
+        <rect x="158" y="106" width="16" height="12" rx="2" fill="#1663a6"/>
+        <rect x="186" y="106" width="16" height="12" rx="2" fill="#1663a6"/>
+        <path d="M0 214 Q40 206 80 214 T160 214 T240 214 T320 214 T420 214" stroke="#8fd0ef" stroke-width="3" fill="none" opacity=".7"/>
+        <path d="M20 232 Q60 224 100 232 T180 232 T260 232 T340 232 T420 232" stroke="#8fd0ef" stroke-width="2" fill="none" opacity=".45"/>
+      </svg>
+    </div>
+    <nav id="nav">
+      <a href="#path" data-v="path">Course path</a>
+      <a href="#review" data-v="review">Review</a>
+      <a href="#alphabet" data-v="alphabet">Alphabet</a>
+      <a href="#sun-letters" data-v="sun-letters">Sun letters</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding-block:28px 56px}
+.vh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+.vh h2{font-size:clamp(28px,4vw,40px)}
+.vh p{margin:6px 0 0;color:var(--mute);max-width:60ch}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.unit{border:2px solid var(--line);border-radius:18px;padding:16px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.unit.next{border-color:var(--red);box-shadow:0 6px 0 var(--red)}
+.unit .n{font-size:14px;color:var(--mute);font-weight:800}
+.unit h3{font-size:22px}
+.unit .mt{color:var(--sea2);font-weight:800}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sun);border-radius:9px}
+.unit .row{display:flex;gap:8px;margin-top:auto}
+.unit .row button{flex:1}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:2px 10px;border-radius:9px;background:var(--soft)}
+.tag.done{background:var(--ok);color:var(--bg)}
+.stage{max-width:680px;margin:0 auto}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.top .bar{flex:1;height:14px}
+.top .bar i{background:var(--ok);transition:width .3s}
+.flash{cursor:pointer;-webkit-user-select:none;user-select:none;width:100%;min-height:280px;border:2px solid var(--line);border-radius:22px;background:var(--card);box-shadow:0 8px 0 var(--line);display:grid;place-content:center;text-align:center;padding:24px;gap:10px}
+.flash .big{font-size:clamp(36px,8vw,60px);font-weight:900;color:var(--sea2);line-height:1.1;overflow-wrap:anywhere}
+.flash .en{font-size:24px;font-weight:800}
+.flash .pr{color:var(--mute)}
+.flash .hint{color:var(--mute);font-size:15px}
+.acts{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.acts button{flex:1 1 140px;min-height:52px}
+.q .lab{color:var(--mute);font-weight:800;font-size:15px}
+.q .big{font-size:clamp(30px,6vw,46px);font-weight:900;margin:6px 0 18px;line-height:1.15;overflow-wrap:anywhere}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{min-height:64px;text-align:start;font-size:18px;box-shadow:0 4px 0 var(--line)}
+.opts button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opts button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--card))}
+@media(max-width:480px){.opts{grid-template-columns:1fr}}
+.type input{width:100%;font-size:22px;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card)}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.keys button{min-width:48px;font-size:20px;padding:6px 10px}
+.fb{margin-top:16px;border-radius:16px;padding:14px 16px;font-weight:700}
+.fb.ok{background:color-mix(in srgb,var(--ok) 16%,var(--bg));color:var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 14%,var(--bg));color:var(--bad)}
+.fb small{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.end{text-align:center;padding:24px 0}
+.end .score{font-size:72px;font-weight:900;color:var(--red);line-height:1}
+.abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.lt{border:2px solid var(--line);border-radius:16px;padding:12px;background:var(--card);text-align:start;display:block;width:100%;font-weight:600}
+.lt b{display:block;font-size:34px;line-height:1.1;font-weight:900}
+.lt.sp{border-color:var(--sun);background:var(--soft)}
+.lt.sp b{color:var(--red)}
+.lt span{display:block;font-size:15px}
+.lt em{display:block;font-size:14px;color:var(--mute);font-style:normal}
+.note{border-left:0;background:var(--soft);border-radius:16px;padding:16px 18px;margin:18px 0}
+.note b{color:var(--red)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+.wlist{display:grid;gap:6px;margin-top:10px}
+.wl{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
+.wl b{color:var(--sea2)}
+.lv{font-size:13px;color:var(--mute);white-space:nowrap}
+.sunl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.sunl span{font-size:26px;font-weight:900;background:var(--sun);color:#10202b;border-radius:10px;min-width:44px;text-align:center;padding:2px 8px}
+.foot{color:var(--mute);font-size:14px;margin-top:40px}
+.listen{font-size:15px;min-height:40px;padding:4px 12px}
+</style>
+<style>
+.sec{margin-top:30px}
+.sh{font-size:20px;margin-bottom:12px;color:var(--sea2)}
+.unit.exam{background:var(--sea);color:#fff;border-color:var(--sea)}
+.unit.exam .n,.unit.exam .mt{color:#fff;opacity:.9}
+.unit.exam button{background:#fff;color:#10202b;border-color:#fff}
+.unit.exam button.pri{background:var(--red);border-color:var(--red);color:#fff}
+.unit.exam.next{box-shadow:0 6px 0 var(--red)}
+.best b{font-size:22px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--soft);border-radius:18px;padding:14px 18px;font-size:18px}
+.prog{min-width:200px;font-weight:700}.prog b{font-size:28px;color:var(--red)}
+.prog .bar{margin-top:6px}
+.tip{margin:0 0 16px}
+.hintl{font-size:24px;letter-spacing:.06em;font-weight:800;color:var(--sea2);margin:-8px 0 12px}
+.exl{background:var(--red);color:#fff;border-radius:12px;padding:8px 14px;font-weight:800;margin:0 0 14px}
+.mist{text-align:start;margin:22px 0;border:2px solid var(--line);border-radius:18px;padding:16px}
+.mist .wl{flex-wrap:wrap}
+.backup textarea{width:100%;font:16px/1.4 ui-monospace,Menlo,monospace;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--card);color:var(--ink);overflow-wrap:anywhere}
+.bkmsg{font-weight:800;color:var(--ok)}
+.linkb{border:0;background:none;padding:0;min-height:0;color:var(--sea2);text-decoration:underline;font-weight:800}
+.lab{color:var(--mute);font-weight:800;font-size:15px;margin:0}
+</style>
+<main class="wrap" id="app"></main>
+
+<script>
+{
+const U=[
+ {id:'sounds',t:'The sounds',mt:'Il-ħsejjes',d:'The letters that are new to English speakers',tip:'Maltese is spelled exactly as it sounds. Learn these and you can read any word aloud.',w:[
+  ['ċ','“ch” as in church','ċaw = bye'],['ġ','“j” as in jam','ġobon = cheese'],['għ','usually silent, stretches the vowel','għaxra = ten, said “AASH-ra”'],['ħ','strong breathy “h”','ħobż = bread'],['h','silent','hu = he, said “oo”'],['ie','long “ee-a” glide, like “ear”','missier = father'],['j','“y” as in yes','jien = I'],['q','a catch in the throat, as in uh-oh','qamar = moon'],['x','“sh” as in shop','xemx = sun'],['ż','“z” as in zoo','żiemel = horse'],['z','“ts” as in cats','grazzi = thank you']]},
+ {id:'greet',t:'Greetings',mt:'Tislijiet',d:'Hello, goodbye, please and thank you',tip:'Bonġu and Bonswa come from Italian. Saħħa, used for goodbye, literally means “health”.',w:[
+  ['Bonġu','Good morning / hello','BON-joo'],['Bonswa','Good evening','BON-swa'],['Il-lejl it-tajjeb','Good night','il-LAYL it-TAI-yeb'],['Merħba','Welcome','MER-hba'],['Grazzi','Thank you','GRAT-see'],['Jekk jogħġbok','Please','yek YOJ-bok'],['Iva','Yes','EE-va'],['Le','No','leh'],['Skużani','Excuse me / sorry','sku-ZA-nee'],['Saħħa','Goodbye (lit. health)','SAH-ha','Ċaw'],['Ċaw','Bye (casual)','chow','Saħħa'],['Kif int?','How are you?','kif INT','Kif inti?'],['Tajjeb, grazzi','Fine, thanks','TAI-yeb GRAT-see'],
+  ['Għandi pjaċir','Pleased to meet you','AAN-dee pya-CHEER'],['Narak għada','See you tomorrow','NA-rak AA-da'],['Grazzi ħafna','Thank you very much','GRAT-see HAF-na'],['M’hemmx problema','No problem','memsh pro-BLEH-ma']]},
+ {id:'getby',t:'Getting by',mt:'Kif tlaħħaq',d:'Survival phrases for real conversations',tip:'“Not” wraps around a verb: ma … x. Nifhem (I understand) → ma nifhimx (I don’t understand).',w:[
+  ['X’jismek?','What is your name?','shYIS-mek'],['Jisimni…','My name is…','yi-SIM-nee'],['Nifhem','I understand','NIF-hem'],['Ma nifhimx','I don’t understand','ma nif-HIMSH'],['Ma nafx','I don’t know','ma NAFSH'],['Titkellem bl-Ingliż?','Do you speak English?','tit-KEL-lem bl-in-GLEEZ'],['Nitkellem ftit Malti','I speak a little Maltese','nit-KEL-lem fteet MAL-tee'],['Bil-mod, jekk jogħġbok','Slowly, please','bil-MOD yek YOJ-bok'],['X’inhu dan?','What is this?','shIN-hu dan'],['Għajnuna!','Help!','aai-NOO-na'],
+  ['Tista’ tgħinni?','Can you help me?','TIS-ta TEEN-nee'],['Kif tgħid … bil-Malti?','How do you say … in Maltese?','kif TEED … bil-MAL-tee']]},
+ {id:'num',t:'Numbers 1–10',mt:'In-numri',d:'Counting, prices and phone numbers',tip:'Għ is silent, so erbgħa sounds like ER-ba and disgħa like DIS-a.',w:[
+  ['wieħed','one (1)','WEE-eh-hed'],['tnejn','two (2)','tnayn'],['tlieta','three (3)','TLEE-eh-ta'],['erbgħa','four (4)','ER-ba'],['ħamsa','five (5)','HAM-sa'],['sitta','six (6)','SIT-ta'],['sebgħa','seven (7)','SEB-a'],['tmienja','eight (8)','TMEEN-ya'],['disgħa','nine (9)','DIS-a'],['għaxra','ten (10)','AASH-ra']]},
+ {id:'fam',t:'Family & people',mt:'Il-familja',d:'Talking about the people around you',tip:'Feminine words often just add -a: tifel (boy) → tifla (girl), nannu → nanna.',w:[
+  ['omm','mother','om'],['missier','father','mis-SEER'],['ħu','brother','hoo'],['oħt','sister','oht'],['iben','son','EE-ben'],['bint','daughter','bint'],['nanna','grandmother','NAN-na'],['nannu','grandfather','NAN-noo'],['raġel','man / husband','RA-jel'],['mara','woman / wife','MA-ra'],['tifel','boy','TI-fel'],['tifla','girl','TIF-la'],['ħabib','friend','ha-BEEB'],['familja','family','fa-MEEL-ya']]},
+ {id:'food',t:'Café & food',mt:'Ikel u xorb',d:'Order in a café and pay the bill',tip:'Nixtieq (I’d like) plus any noun is the polite way to order anything.',w:[
+  ['ilma','water','IL-ma'],['ħobż','bread','hopps'],['kafè','coffee','ka-FEH'],['te','tea','teh'],['ħalib','milk','HA-leeb'],['inbid','wine','in-BEET'],['ħut','fish','hoot'],['laħam','meat','LA-ham'],['ġobon','cheese','JO-bon'],['frott','fruit','frott'],['ħaxix','vegetables','ha-SHEESH'],['zokkor','sugar','TSOK-kor'],['Nixtieq kafè, jekk jogħġbok','I’d like a coffee, please','nish-TEEQ ka-FEH yek YOJ-bok'],['Kemm jiswa?','How much is it?','kemm YIS-wa'],['Il-kont, jekk jogħġbok','The bill, please','il-KONT yek YOJ-bok'],['ikel','food','EE-kel'],['melħ','salt','melh']]},
+ {id:'days',t:'Days & time',mt:'Il-ġranet',d:'The week, today and tomorrow',tip:'Days are numbered from Sunday: It-Tnejn (Monday) literally means “the second”.',w:[
+  ['It-Tnejn','Monday','it-TNAYN'],['It-Tlieta','Tuesday','it-TLEE-eh-ta'],['L-Erbgħa','Wednesday','LER-ba'],['Il-Ħamis','Thursday','il-ha-MEES'],['Il-Ġimgħa','Friday','il-JIM-a'],['Is-Sibt','Saturday','is-SIBT'],['Il-Ħadd','Sunday','il-HADD'],['illum','today','il-LOOM'],['għada','tomorrow','AA-da'],['ilbieraħ','yesterday','il-BEE-rah']]},
+ {id:'col',t:'Colours',mt:'Il-kuluri',d:'Describe what you see',tip:'Colours change for feminine words too: aħmar → ħamra, iswed → sewda, abjad → bajda.',w:[
+  ['abjad','white','AB-yat'],['iswed','black','IS-wet'],['aħmar','red','AH-mar'],['aħdar','green','AH-dar'],['blu','blue','bloo'],['isfar','yellow','IS-far'],['kannella','brown','kan-NEL-la'],['griż','grey','greess'],['ħamra','red (feminine)','HAM-ra'],['sewda','black (feminine)','SEW-da']]},
+ {id:'town',t:'Around town',mt:'Fil-belt',d:'Ask for directions and find your way',tip:'Use Fejn hu…? for masculine things and Fejn hi…? for feminine ones.',w:[
+  ['Fejn hu…?','Where is…?','fayn HOO','Fejn hi…?'],['lemin','right','LE-min'],['xellug','left','shel-LOOK'],['dritt','straight on','dritt'],['triq','street / road','treeq'],['knisja','church','KNIS-ya'],['baħar','sea','BA-har'],['bajja','bay / beach','BAI-ya'],['ħanut','shop','ha-NOOT'],['spiżerija','pharmacy','spi-ze-REE-ya'],['tabib','doctor','ta-BEEB'],['karozza tal-linja','bus','ka-ROT-sa tal-LIN-ya'],['ajruport','airport','ai-ru-PORT'],['belt','city / town','belt'],['vapur','ship / ferry','va-POOR']]},
+ {id:'pro',t:'Me, you, us',mt:'Il-pronomi',d:'Pronouns, and how Maltese drops “to be”',tip:'There is no “am / is / are” in the present: Jien Malti = I (am) Maltese.',w:[
+  ['jien','I','yeen','jiena'],['int','you (one person)','int','inti'],['hu','he','oo','huwa'],['hi','she','ee','hija'],['aħna','we','AH-na'],['intom','you (several people)','IN-tom'],['huma','they','OO-ma'],['Jien Malti','I am Maltese (no word for “am”)','yeen MAL-tee','Jiena Malti'],['Hi tajba','She is good / kind','ee TAI-ba'],['Jien minn Malta','I am from Malta','yeen minn MAL-ta','Jiena minn Malta'],['Int minn fejn?','Where are you from?','int minn FAYN','Minn fejn int?']]},
+ {id:'adj',t:'Describing things',mt:'L-aġġettivi',d:'Adjectives, and the -a ending for feminine',tip:'Adjectives come after the noun and add -a for feminine words: tajjeb → tajba, kbir → kbira.',w:[
+  ['tajjeb','good (masculine)','TAI-yeb'],['tajba','good (feminine)','TAI-ba'],['kbir','big','kbeer'],['kbira','big (feminine)','KBEE-ra'],['żgħir','small','zeer'],['sabiħ','beautiful','sa-BEEH'],['ġdid','new','jdeet'],['qadim','old (things)','’a-DEEM'],['sħun','hot','s-HOON'],['kiesaħ','cold','KEE-eh-sah'],['għali','expensive','AA-lee'],['irħis','cheap','ir-HEES'],['faċli','easy','FA-chlee'],['diffiċli','difficult','dif-FEE-chlee'],['Il-kafè sħun','The coffee is hot','il-ka-FEH s-HOON'],['Id-dar kbira','The house is big','id-DAR KBEE-ra']]},
+ {id:'verbs1',t:'I and you: verbs',mt:'Jien u int',d:'Present tense for “I” and “you”',tip:'Present tense: n- for “I”, t- for “you”. Nixrob = I drink, tixrob = you drink.',w:[
+  ['nixrob','I drink','NISH-rob'],['tixrob','you drink','TISH-rob'],['niekol','I eat','NEE-eh-kol'],['tiekol','you eat / she eats','TEE-eh-kol'],['immur','I go','im-MOOR'],['tmur','you go / she goes','tmoor'],['nagħmel','I do / I make','NA-mel'],['naqra','I read','NA’-ra'],['nikteb','I write','NIK-teb'],['naħdem','I work','NAH-dem'],['taħdem','you work / she works','TAH-dem'],['Inħobb','I love / I like','in-HOBB','nħobb'],['Tħobb il-ħut?','Do you like fish?','t-HOBB il-HOOT'],['Ngħix f’Malta','I live in Malta','n-EESH f-MAL-ta','Ngħix Malta|Ngħix ġo Malta']]},
+ {id:'num2',t:'Numbers 11–100',mt:'Numri kbar',d:'Prices, ages, bus routes',tip:'From 21 to 99 the units come first: wieħed u għoxrin = “one and twenty”.',w:[
+  ['ħdax','11 (eleven)','hdash'],['tnax','12 (twelve)','tnash'],['tlettax','13 (thirteen)','tlet-TASH'],['erbatax','14 (fourteen)','er-ba-TASH'],['ħmistax','15 (fifteen)','hmis-TASH'],['għoxrin','20 (twenty)','osh-REEN'],['wieħed u għoxrin','21 (twenty-one)','WEE-eh-hed oo osh-REEN'],['tletin','30 (thirty)','tle-TEEN'],['erbgħin','40 (forty)','er-BEEN'],['ħamsin','50 (fifty)','ham-SEEN'],['sittin','60 (sixty)','sit-TEEN'],['sebgħin','70 (seventy)','seb-EEN'],['tmenin','80 (eighty)','tme-NEEN'],['disgħin','90 (ninety)','dis-EEN'],['mija','100 (one hundred)','MEE-ya']]},
+ {id:'time',t:'Telling the time',mt:'Il-ħin',d:'Hours, parts of the day, weeks and years',tip:'Hours take “the”: is-sagħtejn = two o’clock. Add u nofs for half past, u kwart for quarter past.',w:[
+  ['X’ħin hu?','What time is it?','sh-HEEN oo'],['Is-siegħa','one o’clock','is-SEE-a'],['Is-sagħtejn','two o’clock','is-sa-TAYN'],['Is-sebgħa u nofs','half past seven','is-SEB-a oo NOFS'],['u kwart','quarter past','oo KWART'],['nieqes kwart','quarter to','NEE-eh-’es KWART'],['filgħodu','in the morning','fil-AW-du'],['wara nofsinhar','in the afternoon','WA-ra nof-si-NAR'],['filgħaxija','in the evening','fil-a-SHEE-ya'],['bil-lejl','at night','bil-LAYL'],['issa','now','IS-sa'],['siegħa','hour','SEE-a'],['minuta','minute','mi-NOO-ta'],['ġimgħa','week','JIM-a'],['xahar','month','SHA-ar'],['sena','year','SE-na']]},
+ {id:'shop',t:'Shopping',mt:'Ix-xiri',d:'Markets, shops and paying',tip:'Dan = this (masculine), din = this (feminine). Irrid = I want; Nixtieq = I would like (more polite).',w:[
+  ['Għandek…?','Do you have…?','AAN-dek'],['Irrid…','I want…','ir-REED'],['Nista’ nħallas bil-karta?','Can I pay by card?','NIS-ta n-HAL-las bil-KAR-ta'],['flus','money','floos'],['ewro','euro','EW-ro'],['borża','bag','BOR-za'],['suq','market','sooq'],['dan','this (masculine)','dan'],['din','this (feminine)','din'],['Daqshekk, grazzi','That’s all, thanks','da’s-HEKK GRAT-see'],['tadam','tomatoes','ta-DAM'],['tuffieħ','apples','tuf-FEE-eh'],['larinġ','oranges','la-RINCH'],['patata','potatoes','pa-TA-ta'],['ħobża','a loaf of bread','HOB-za']]},
+ {id:'home',t:'At home',mt:'Id-dar',d:'Rooms, furniture and pets',tip:'Many household words are feminine and end in -a: kamra, mejda, tieqa.',w:[
+  ['dar','house / home','dar'],['kamra','room','KAM-ra'],['kċina','kitchen','k-CHEE-na'],['kamra tal-banju','bathroom','KAM-ra tal-BAN-yu'],['sodda','bed','SOD-da'],['mejda','table','MAY-da'],['siġġu','chair','SIJ-ju'],['bieb','door','bee-EP'],['tieqa','window','TEE-eh-’a'],['bejt','roof','bayt'],['ġnien','garden','jnee-EN'],['ċavetta','key','cha-VET-ta'],['kelb','dog','kelp'],['qattus','cat','’at-TOOS']]},
+ {id:'body',t:'Body & health',mt:'Is-saħħa',d:'Tell a doctor or pharmacist what is wrong',tip:'Għandi (I have) builds most health phrases: Għandi d-deni = I have a fever.',w:[
+  ['ras','head','ras'],['għajn','eye','ayn'],['widna','ear','WID-na'],['ħalq','mouth','hal’'],['id','hand','eet'],['sieq','foot','see-EQ'],['żaqq','stomach / belly','za’'],['dahar','back','DA-ar'],['Qed inħossni ħażin','I feel ill','’ed in-HOS-nee ha-ZEEN'],['Għandi uġigħ ta’ ras','I have a headache','AAN-dee u-JEE ta RAS'],['Għandi d-deni','I have a fever','AAN-dee d-DE-nee'],['mediċina','medicine','me-di-CHEE-na'],['Ċempel ambulanza!','Call an ambulance!','CHEM-pel am-bu-LAN-za']]},
+ {id:'weather',t:'Weather & seasons',mt:'It-temp',d:'Small talk about the sun, wind and sea',tip:'Qed + verb means “right now”: Qed tagħmel ix-xita = it is raining (now).',w:[
+  ['temp','weather','temp'],['xemx','sun','shemsh'],['xita','rain','SHEE-ta'],['riħ','wind','reeh'],['sħab','clouds','s-HAP'],['Qed tagħmel is-sħana','It’s hot','ed TA-mel is-s-HA-na'],['Qed tagħmel il-kesħa','It’s cold','ed TA-mel il-KES-ha'],['Qed tagħmel ix-xita','It’s raining','ed TA-mel ish-SHEE-ta'],['Il-baħar imqalleb','The sea is rough','il-BA-har im-’AL-leb'],['sajf','summer','saif'],['xitwa','winter','SHIT-wa'],['rebbiegħa','spring','reb-BEE-a'],['ħarifa','autumn','ha-REE-fa']]},
+ {id:'verbs2',t:'He, she, we, they',mt:'Hu, hi, aħna, huma',d:'The rest of the present tense',tip:'j- for he and they, t- for she, n- for we; plurals add -u. Jiekol → jieklu.',w:[
+  ['Hu jiekol','He eats','oo YEE-eh-kol'],['Hi tiekol','She eats','ee TEE-eh-kol'],['Aħna nieklu','We eat','AH-na NEEK-lu'],['Huma jieklu','They eat','OO-ma YEEK-lu'],['Intom tieklu','You (all) eat','IN-tom TEEK-lu'],['Hu jixrob','He drinks','oo YISH-rob'],['Aħna nixorbu','We drink','AH-na ni-SHOR-bu'],['Huma jixorbu','They drink','OO-ma yi-SHOR-bu'],['Hu jmur','He goes','oo ymoor'],['Aħna mmorru','We go','AH-na MMOR-ru'],['Huma jmorru','They go','OO-ma YMOR-ru'],['Hi taħdem','She works','ee TAH-dem'],['Aħna naħdmu','We work','AH-na NAHD-mu'],['Huma jgħixu Għawdex','They live in Gozo','OO-ma YEE-shu AW-desh']]},
+ {id:'past',t:'The past tense',mt:'Il-passat',d:'Say what you did yesterday',tip:'For “I” in the past, drop the prefix and end in -t: kilt (I ate), mort (I went), xrobt (I drank).',w:[
+  ['kilt','I ate','kilt'],['xrobt','I drank','shrobt'],['mort','I went','mort'],['għamilt','I did / I made','a-MILT'],['rajt','I saw','rait'],['smajt','I heard','smait'],['ħdimt','I worked','hdimt'],['ktibt','I wrote','ktibt'],['qrajt','I read (past)','’rait'],['kiel','he ate','kee-EL'],['kielet','she ate','KEE-eh-let'],['morna','we went','MOR-na'],['marru','they went','MAR-ru'],['Ilbieraħ mort il-bajja','Yesterday I went to the beach','il-BEE-rah MORT il-BAI-ya','Mort il-bajja lbieraħ']]},
+ {id:'quest',t:'Asking questions',mt:'Il-mistoqsijiet',d:'Who, what, where, when, why, how',tip:'X’ is short for xi (what) and joins the next word: X’ħin hu? = What time is it?',w:[
+  ['Xi?','What?','shee','X’?'],['Min?','Who?','min'],['Fejn?','Where?','fayn'],['Meta?','When?','ME-ta'],['Għaliex?','Why?','aa-LEESH'],['Kif?','How?','kif'],['Kemm?','How much? / How many?','kemm'],['Liema?','Which?','LEE-eh-ma'],['Min hu dan?','Who is this?','min OO dan'],['Meta jitlaq il-vapur?','When does the ferry leave?','ME-ta YIT-la’ il-va-POOR'],['Fejn toqgħod?','Where do you live?','fayn TO’-ot'],['Għaliex le?','Why not?','aa-LEESH leh']]},
+ {id:'poss',t:'My and your',mt:'Tiegħi u tiegħek',d:'Possessive endings on nouns',tip:'Endings show who owns it: -i my, -ek your, -u his, -ha her, -na our. Dar → dari, darek, daru, darha, darna.',w:[
+  ['dari','my house','DA-ree'],['darek','your house','DA-rek'],['daru','his house','DA-ru'],['darha','her house','DAR-ha'],['darna','our house','DAR-na'],['ommi','my mother','OM-mee'],['missieri','my father','mis-SEE-eh-ree'],['ħija','my brother','HEE-ya'],['oħti','my sister','OH-tee'],['ismi','my name','IS-mee'],['ismek','your name','IS-mek'],['Dan ħabibi','This is my friend (male)','dan ha-BEE-bee'],['Din ħabibti','This is my friend (female)','din ha-BEEB-tee'],['tiegħi','mine','TEE-eh-ee'],['Il-karozza tiegħi','my car','il-ka-ROT-sa TEE-eh-ee']]},
+ {id:'feel',t:'Feelings',mt:'Is-sentimenti',d:'How you are, really',tip:'Hunger and thirst are things you “have”: Għandi l-ġuħ = I have the hunger.',w:[
+  ['kuntent','happy','kun-TENT'],['imdejjaq','sad / fed up','im-DAY-ya’'],['għajjien','tired','ai-YEEN'],['irrabjat','angry','ir-rab-YAT'],['inkwetat','worried','in-kwe-TAT'],['Għandi l-ġuħ','I’m hungry','AAN-dee l-JOOH'],['Għandi l-għatx','I’m thirsty','AAN-dee l-ATCH'],['Inħobbok','I love you','in-HOB-bok'],['Nimmissjak','I miss you','nim-MIS-yak'],['Ma jimpurtax','It doesn’t matter','ma yim-pur-TASH'],['Mela!','Of course! / Sure!','ME-la'],['Taqtax qalbek','Don’t lose heart','ta’-TASH ’AL-bek']]},
+ {id:'sent',t:'Real conversations',mt:'Konversazzjoni',d:'Whole sentences you will use this week',tip:'Say each sentence out loud before you type it. Speaking and writing together is the fastest way to remember.',w:[
+  ['Nitgħallem il-Malti','I am learning Maltese','nit-AL-lem il-MAL-tee'],['Il-Malti diffiċli imma sabiħ','Maltese is difficult but beautiful','il-MAL-tee dif-FEE-chlee IM-ma sa-BEEH'],['Tista’ tirrepeti, jekk jogħġbok?','Can you repeat, please?','TIS-ta tir-re-PE-tee yek YOJ-bok'],['Għandi bżonn taxi','I need a taxi','AAN-dee BZONN TAK-si'],['Nixtieq nibbukkja mejda għal tnejn','I would like to book a table for two','nish-TEEQ nib-BUK-ya MAY-da al TNAYN'],['Ftit ftit','Little by little','fteet fteet'],['Ejja!','Come on! / Come!','AY-ya'],['ħafna','a lot / very','HAF-na'],['imma','but','IM-ma'],['u','and','oo'],['jew','or','yew'],['Iva, nifhem ftit','Yes, I understand a little','EE-va NIF-hem fteet']]}
+];
+const SECTIONS=[
+ ['First steps',['sounds','greet','getby']],
+ ['Everyday words',['num','fam','food']],
+ ['Out and about',['days','col','town']],
+ ['Building sentences',['pro','adj','verbs1']],
+ ['Daily life',['num2','time','shop']],
+ ['Home and health',['home','body','weather']],
+ ['Talking about people',['verbs2','past','quest']],
+ ['Real conversations',['poss','feel','sent']]
+];
+
+const ABC=[['a','a as in father',0],['b','b',0],['ċ','ch as in church',1],['d','d',0],['e','e as in bed',0],['f','f',0],['ġ','j as in jam',1],['g','g as in go',0],['għ','silent, stretches vowels',1],['h','silent',1],['ħ','strong breathy h',1],['i','ee as in machine',0],['ie','ee-a, like “ear”',1],['j','y as in yes',1],['k','k',0],['l','l',0],['m','m',0],['n','n',0],['o','o as in hot',0],['p','p',0],['q','glottal stop, as in uh-oh',1],['r','rolled r',0],['s','s',0],['t','t',0],['u','oo as in put',0],['v','v',0],['w','w',0],['x','sh as in shop',1],['ż','z as in zoo',1],['z','ts as in cats',1]];
+const SUN=[['xemx','sun'],['tifel','boy'],['raġel','man'],['dar','house'],['nanna','grandmother'],['ċikkulata','chocolate'],['żiemel','horse'],['zalza','sauce'],['sodda','bed'],['triq','street'],['nies','people'],['ktieb','book'],['baħar','sea'],['qamar','moon'],['ġobon','cheese'],['kelb','dog'],['ħobż','bread'],['mara','woman'],['familja','family'],['bajja','bay'],['ilma','water'],['omm','mother'],['ajruport','airport'],['ikel','food']];
+const SL='ċdnrstxżz';
+const ALL=U.flatMap(u=>u.w.map(x=>({mt:x[0],en:x[1],p:x[2],alt:x[3]?x[3].split('|'):[],u:u.id})));
+const UB=Object.fromEntries(U.map(u=>[u.id,u]));
+const ORDER=[];
+SECTIONS.forEach((s,i)=>{s[1].forEach(id=>ORDER.push({k:'unit',u:UB[id],sec:i}));ORDER.push({k:'exam',id:'ex'+(i+1),t:'Exam '+(i+1),units:s[1],n:20,sec:i})});
+ORDER.push({k:'exam',id:'final',t:'Final exam',units:U.map(u=>u.id),n:30,sec:SECTIONS.length});
+const IV=[0,1,2,4,8,16,30];
+const K='mt-learn-v1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const today=()=>{const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5)};
+const def=()=>({k:{},xp:0,streak:0,last:null,done:{},ex:{}});
+let S;try{S=Object.assign(def(),JSON.parse(localStorage.getItem(K))||{})}catch(e){S=def()}
+if(!S.ex)S.ex={};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+let view='path',L=null,voice=null,voices=[];
+
+function audioBar(){
+  const el=document.getElementById('audio');if(!el)return;
+  if(!voice){el.innerHTML='<span>Sound: no Maltese voice in this browser. On a computer, open the course in <b>Microsoft Edge</b> to hear every word read aloud.</span>';return}
+  el.innerHTML=`<span>Sound on</span>${voices.length>1?`<select id="vsel" aria-label="Voice">${voices.map(v=>`<option ${v===voice?'selected':''}>${esc(v.name)}</option>`).join('')}</select>`:''}<button id="spd">${S.slow?'Speed: slow':'Speed: normal'}</button><button id="auto" class="${S.auto!==false?'on':''}">Auto-play ${S.auto!==false?'on':'off'}</button><button data-say="Merħba! Bonġu.">Test</button>`;
+}
+const pickVoice=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^mt/i.test(v.lang)||/maltese|malti/i.test(v.name)).sort((a,b)=>/natural|neural|online/i.test(b.name)-/natural|neural|online/i.test(a.name))}catch(e){voices=[]}voice=voices.find(v=>v.name===S.vn)||voices[0]||null;audioBar()};
+try{pickVoice();speechSynthesis.onvoiceschanged=()=>{const had=!!voice;pickVoice();if(!had&&voice&&view!=='lesson')render()}}catch(e){}
+setTimeout(pickVoice,1500);
+const say=t=>{if(!voice)return;try{const u=new SpeechSynthesisUtterance(t.replace(/…/g,''));u.voice=voice;u.lang=voice.lang;u.rate=S.slow?.6:.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+const listenBtn=t=>voice?`<button class="listen" data-say="${esc(t)}">Listen</button>`:'';
+
+const tick=()=>{const t=today();if(S.last!==t){S.streak=S.last===t-1?S.streak+1:1;S.last=t}};
+const grade=(w,r)=>{const k=S.k[w.mt]||{b:0,d:0};if(r==='ok'){k.b=Math.min(k.b+1,6);S.xp+=10}else if(r==='hint'){k.b=Math.max(k.b,1);S.xp+=3}else k.b=0;k.d=today()+IV[k.b];S.k[w.mt]=k;tick();save()};
+const learned=w=>(S.k[w.mt]?.b||0)>=1;
+const dueList=()=>ALL.filter(w=>S.k[w.mt]&&S.k[w.mt].d<=today());
+const isDone=o=>o.k==='unit'?!!S.done[o.u.id]:!!S.ex[o.id]?.p;
+const nextItem=()=>ORDER.find(o=>!isDone(o));
+
+// answer checking
+const norm=s=>s.toLowerCase().replace(/[’'`.,!?…¿;:]/g,'').replace(/\s+/g,' ').trim();
+const loose=s=>norm(s).replace(/ħ/g,'h').normalize('NFD').replace(/[̀-ͯ]/g,'');
+const core=en=>en.toLowerCase().replace(/\((lit\.|casual|no word)[^)]*\)/g,'').replace(/[?!.…]/g,'').split('/').map(s=>s.trim()).filter(Boolean);
+const lev=(a,b)=>{const m=a.length,n=b.length;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]};
+function answersFor(w){
+  const mine=core(w.en),out=[w.mt,...w.alt];
+  ALL.forEach(x=>{if(x!==w&&x.u!=='sounds'&&core(x.en).some(c=>mine.includes(c)))out.push(x.mt,...x.alt)});
+  return out;
+}
+function check(v,w,strict){
+  const A=answersFor(w),nv=norm(v),lv=loose(v);
+  if(A.some(a=>norm(a)===nv))return{ok:true};
+  if(A.some(a=>loose(a)===lv))return{ok:true,note:'Correct, but check the accents: '+w.mt};
+  const near=A.some(a=>loose(a).length>4&&lev(loose(a),lv)<=1);
+  if(near)return strict?{ok:false,note:'So close, one letter off'}:{ok:true,note:'Almost! One letter off: '+w.mt};
+  return{ok:false};
+}
+
+function stats(){
+  const t=today();
+  $('#sStreak').textContent=(S.last===t||S.last===t-1)?S.streak:0;
+  $('#sWords').textContent=ALL.filter(learned).length+' / '+ALL.length;
+  $('#sXp').textContent=S.xp;
+  $('#sDue').textContent=dueList().length;
+}
+
+function unitCard(o,n,nx){
+  const u=o.u,k=u.w.filter(x=>learned({mt:x[0]})).length,pc=Math.round(k/u.w.length*100);
+  return `<div class="unit${o===nx?' next':''}"><span class="n">Unit ${n} · ${u.w.length} items ${S.done[u.id]?'<span class="tag done">Complete</span>':o===nx?'<span class="tag">Up next</span>':''}</span>
+   <h3>${esc(u.t)}</h3><span class="mt">${esc(u.mt)}</span><span>${esc(u.d)}</span>
+   <div class="bar" aria-label="${pc}% learned"><i style="width:${pc}%"></i></div>
+   <div class="row"><button data-learn="${u.id}" ${o===nx?'class="pri"':''}>Learn</button><button data-quiz="${u.id}">Quiz</button></div></div>`;
+}
+function examCard(o,nx){
+  const r=S.ex[o.id],cnt=ALL.filter(w=>o.units.includes(w.u)&&w.u!=='sounds').length;
+  return `<div class="unit exam${o===nx?' next':''}"><span class="n">${o.id==='final'?'Everything so far':'Covers the 3 units above'} ${r?.p?'<span class="tag done">Passed</span>':o===nx?'<span class="tag">Up next</span>':''}</span>
+   <h3>${esc(o.t)}</h3><span class="mt">Eżami · all written</span>
+   <span>${Math.min(o.n,cnt)} questions from ${cnt} words. Type every answer in Maltese. No hints. Pass mark 80%.</span>
+   ${r?`<span class="best">Best score <b>${r.b}%</b></span>`:''}
+   <div class="row"><button data-exam="${o.id}" class="${o===nx?'pri':''}">${r?'Retake exam':'Start exam'}</button></div></div>`;
+}
+function vPath(){
+  const nx=nextItem();let n=0;
+  const doneN=ORDER.filter(isDone).length;
+  const secs=SECTIONS.map((s,i)=>{const items=ORDER.filter(o=>o.sec===i);
+    return `<section class="sec"><h3 class="sh">Part ${i+1} · ${esc(s[0])}</h3><div class="units">${items.map(o=>o.k==='unit'?unitCard(o,++n,nx):examCard(o,nx)).join('')}</div></section>`}).join('');
+  const fin=ORDER[ORDER.length-1];
+  return `<div class="vh"><div><h2>Your course path</h2><p>${U.length} units in ${SECTIONS.length} parts. Each unit is flashcards, then a quiz that mixes picking and typing. Every third unit ends in an exam where everything is written.</p></div>
+  <div class="prog"><b>${doneN}</b> of ${ORDER.length} steps done<div class="bar"><i style="width:${Math.round(doneN/ORDER.length*100)}%"></i></div></div></div>
+  ${nx?`<div class="cta"><span>Up next: <b>${esc(nx.k==='unit'?nx.u.t:nx.t)}</b></span><button class="pri" ${nx.k==='unit'?`data-learn="${nx.u.id}"`:`data-exam="${nx.id}"`}>${nx.k==='unit'?'Continue learning':'Start exam'}</button></div>`:'<div class="cta"><span><b>Prosit!</b> You have finished the whole course. Keep your review queue at zero to hold on to it.</span></div>'}
+  ${secs}<section class="sec"><h3 class="sh">Finish line</h3><div class="units">${examCard(fin,nx)}</div></section>
+  <p class="foot">Progress is saved in this browser only. Pronunciation guides use English spellings; capitals mark the stressed syllable, and ’ marks the catch in the throat for q.</p>`;
+}
+
+function vReview(){
+  const d=dueList(),seen=ALL.filter(w=>S.k[w.mt]),miss=seen.filter(w=>S.k[w.mt].b===0);
+  const weak=seen.slice().sort((a,b)=>S.k[a.mt].b-S.k[b.mt].b).slice(0,12);
+  return `<div class="vh"><div><h2>${d.length?d.length+' words to review':'All caught up'}</h2><p>Words come back on a widening schedule: tomorrow, then 2, 4, 8, 16 and 30 days. Miss one and it starts again. Reviews are written, because typing is what makes words stick.</p></div></div>
+  <div class="acts" style="margin:0 0 22px"><button class="pri" id="goRev" ${d.length?'':'disabled'}>Review ${d.length} due</button><button id="goMiss" ${miss.length?'':'disabled'}>Practise ${miss.length} mistakes</button><button id="goMix" ${seen.length>=5?'':'disabled'}>20 random written</button></div>
+  ${seen.length?`<div class="two"><div><h3>Weakest words</h3><div class="wlist">${weak.map(w=>`<div class="wl"><span><b>${esc(w.mt)}</b> · ${esc(w.en)}</span><span class="lv">level ${S.k[w.mt].b}/6</span></div>`).join('')}</div></div>
+  <div><h3>Learned by unit</h3><div class="wlist">${U.map(u=>{const n=u.w.filter(x=>learned({mt:x[0]})).length;return `<div class="wl"><span>${esc(u.t)}</span><span class="lv">${n}/${u.w.length}</span></div>`}).join('')}</div></div></div>`
+  :`<div class="note">Nothing to review yet. Start <b>Unit 1</b> on the course path and words you learn will appear here.</div>`}
+  <section class="sec backup"><h3 class="sh">Back up your progress</h3>
+  <p>Your progress lives in this browser only. Copy this code and keep it in Notes, then paste it here on any phone or browser to carry on where you left off.</p>
+  <div class="acts" style="margin:0 0 10px"><button id="bkCopy" class="pri">Copy backup code</button></div>
+  <textarea id="bkOut" readonly rows="3" aria-label="Your backup code"></textarea>
+  <p style="margin-top:18px"><b>Restore:</b> paste a backup code below. This replaces the progress on this device.</p>
+  <textarea id="bkIn" rows="3" placeholder="Paste a backup code" aria-label="Paste a backup code"></textarea>
+  <div class="acts" style="margin:10px 0 0"><button id="bkRestore">Restore progress</button></div>
+  <p id="bkMsg" class="bkmsg" aria-live="polite"></p></section>`;
+}
+
+function vAbc(){
+  const cap=s=>s.length>1?s[0].toUpperCase()+s.slice(1):s.toUpperCase();
+  return `<div class="vh"><div><h2>The Maltese alphabet</h2><p>30 letters. Most sound as in English; the highlighted ones are the ones to learn. Maltese is written exactly as it is said, so once these are in place you can read any word aloud.</p></div>
+  <button class="pri" data-learn="sounds">Practise the new sounds</button></div>
+  <div class="abc">${ABC.map(a=>`<button class="lt${a[2]?' sp':''}" data-say="${esc(a[0])}"><b>${esc(cap(a[0]))} ${esc(a[0])}</b><span>${esc(a[1])}</span>${a[2]?`<em>${esc((U[0].w.find(x=>x[0]===a[0])||['','',''])[2])}</em>`:''}</button>`).join('')}</div>
+  <div class="note"><b>Two habits that help:</b> stress usually falls on the second-to-last syllable, and doubled consonants are held longer (<i>sitta</i>, six, has a clear “t-t”).</div>`;
+}
+
+function vSun(){
+  return `<div class="vh"><div><h2>Sun and moon letters</h2><p>“The” in Maltese is <b>il-</b>. Before nine “sun letters” the l changes to match the first letter of the noun, and before a vowel it shrinks to <b>l-</b>.</p></div>
+  <button class="pri" id="goSun">Start the drill</button></div>
+  <div class="two"><div class="note"><b>Sun letters</b><div class="sunl">${[...SL].map(c=>`<span>${c}</span>`).join('')}</div>
+  ix-xemx (the sun), it-tifel (the boy), ir-raġel (the man), id-dar (the house)</div>
+  <div class="note"><b>Everything else</b><p style="margin:6px 0">Moon letters keep <b>il-</b>: il-ktieb (the book), il-qamar (the moon), il-ġobon (the cheese).</p>Vowels take <b>l-</b>: l-ilma (the water), l-omm (the mother).</div></div>`;
+}
+
+function startLearn(id){const u=UB[id];L={mode:'cards',u,q:ALL.filter(w=>w.u===id),i:0,flip:false,again:new Set()};view='lesson';render();scrollTo(0,0)}
+
+function mcOpts(w,f){
+  let src=ALL.filter(x=>x.u===w.u&&x[f]!==w[f]);if(src.length<3)src=src.concat(ALL.filter(x=>x.u!==w.u&&x[f]!==w[f]));
+  const seen=new Set([w[f]]),pick=[];
+  for(const x of shuf(src)){if(!seen.has(x[f])){seen.add(x[f]);pick.push(x)}if(pick.length===3)break}
+  return shuf([w,...pick]);
+}
+function buildQuiz(items,o){
+  o=o||{};const exam=!!o.exam;
+  let pool=shuf(items.filter(w=>!exam||w.u!=='sounds')).slice(0,o.n||15);
+  const qs=pool.map(w=>{
+    let ty;
+    if(exam||o.written)ty='type';
+    else if(w.u==='sounds')ty=Math.random()<.5?'mt2en':'en2mt';
+    else{const r=Math.random();ty=r<.5?'type':r<.75?'mt2en':'en2mt'}
+    return ty==='type'?{w,ty}:{w,ty,opts:mcOpts(w,ty==='mt2en'?'en':'mt')};
+  });
+  L={mode:'quiz',u:o.u||null,ex:o.ex||null,exam,title:o.title,qs,i:0,score:0,ans:null,xp0:S.xp,miss:[]};view='lesson';render();scrollTo(0,0);
+}
+function startExam(id){const o=ORDER.find(x=>x.id===id);buildQuiz(ALL.filter(w=>o.units.includes(w.u)),{exam:true,ex:o,title:o.t,n:o.n})}
+
+function vLesson(){
+  if(L.mode==='cards'){
+    const w=L.q[L.i],pc=Math.round(L.i/L.q.length*100);
+    return `<div class="stage"><div class="top"><button id="quit" aria-label="Back to path">Back</button><div class="bar"><i style="width:${pc}%"></i></div><span>${L.i+1}/${L.q.length}</span></div>
+    ${L.i===0?`<div class="note tip"><b>Tip:</b> ${esc(L.u.tip)}</div>`:''}
+    <p class="lab" style="color:var(--mute);font-weight:800;margin:0 0 8px">${esc(L.u.t)} · flashcards</p>
+    <div class="flash" id="flip" role="button" tabindex="0" aria-label="Flip card"><span class="big">${esc(w.mt)}</span>
+    ${L.flip?`<span class="en">${esc(w.en)}</span><span class="pr">${esc(w.p)}</span>`:`<span class="hint">Say it out loud, then tap to reveal</span>`}</div>
+    <div class="acts">${L.flip?`<button id="again">Again</button><button class="pri" id="got">Got it</button>`:`<button class="pri" id="flip2">Show answer</button>`}${listenBtn(w.mt)}</div>
+    <p class="foot">Got it on every card? <button class="linkb" id="skipq">Skip to the quiz</button></p></div>`;
+  }
+  if(L.mode==='quiz'){
+    const q=L.qs[L.i],w=q.w,pc=Math.round(L.i/L.qs.length*100),a=L.ans;
+    let body='';
+    if(q.ty==='type'){
+      const hint=L.hint?w.mt.split(' ').map(x=>x.slice(0,L.hint)+'·'.repeat(Math.max(0,[...x].length-L.hint))).join(' '):'';
+      body=`<p class="lab">Write this in Maltese</p><div class="big">${esc(w.en)}</div>
+      ${hint&&!a?`<p class="hintl">${esc(hint)}</p>`:''}
+      <form class="type" id="tf"><input id="tin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" lang="mt" placeholder="Type your answer" ${a?'disabled':''} value="${a?esc(a.v):''}">
+      <div class="keys">${['ċ','ġ','għ','ħ','ie','ż','’'].map(k=>`<button type="button" data-k="${k}" ${a?'disabled':''}>${k}</button>`).join('')}</div>
+      ${a?'':`<div class="acts" style="margin-top:6px"><button class="pri">Check</button>${L.exam?'':'<button type="button" id="hintb">Hint</button>'}<button type="button" id="idk">I don’t know</button></div>`}</form>`;
+    }else{
+      const f=q.ty==='mt2en'?'en':'mt';
+      body=`<p class="lab">${q.ty==='mt2en'?'What does this mean?':'How do you say this in Maltese?'}</p><div class="big">${esc(q.ty==='mt2en'?w.mt:w.en)}</div>${q.ty==='mt2en'&&!a&&voice?`<p style="margin:-8px 0 14px">${listenBtn(w.mt)}</p>`:''}
+      <div class="opts">${q.opts.map((o,i)=>`<button data-o="${i}" class="${a?(o===w?'right':a.pick===i?'wrong':''):''}" ${a?'disabled':''}>${esc(o[f])}</button>`).join('')}</div>`;
+    }
+    const fb=a?`<div class="fb ${a.ok?'ok':'no'}">${a.ok?(a.note?esc(a.note):'Correct!'):(a.note?esc(a.note):'Not quite')}<small>${esc(w.mt)} = ${esc(w.en)} · say it ${esc(w.p)}</small></div>
+      <div class="acts"><button class="pri" id="next">${L.i+1<L.qs.length?'Continue':'See results'}</button>${listenBtn(w.mt)}</div>`:'';
+    return `<div class="stage q${L.exam?' isexam':''}"><div class="top"><button id="quit">Back</button><div class="bar"><i style="width:${pc}%"></i></div><span>${L.i+1}/${L.qs.length}</span></div>
+    ${L.exam?`<p class="exl">${esc(L.title)} · all written · ${L.score} correct so far</p>`:''}${body}${fb}</div>`;
+  }
+  const n=L.qs.length,pc=Math.round(L.score/n*100),pass=pc>=80,nx=nextItem();
+  return `<div class="stage end"><p class="lab" style="color:var(--mute);font-weight:800">${esc(L.title)}</p><div class="score">${pc}%</div>
+  <p style="margin:6px 0 0">${L.score} of ${n} correct · +${S.xp-L.xp0} XP</p>
+  <h2 style="margin:14px 0 8px">${pass?'Prosit! That is a pass.':'Not yet. You need 80% to pass.'}</h2>
+  ${L.miss.length?`<div class="mist"><h3>Go over these</h3>${L.miss.map(m=>`<div class="wl"><span><b>${esc(m.w.mt)}</b> · ${esc(m.w.en)}</span><span class="lv">${m.v?'you wrote '+esc(m.v):'skipped'}</span></div>`).join('')}<p class="foot" style="margin-top:10px">These are now in your review queue.</p></div>`:''}
+  <div class="acts"><button id="quit">Back to path</button>${L.u||L.ex?`<button id="retry">Try again</button>`:''}${nx&&(L.u||L.ex)?`<button class="pri" id="goNext">Next: ${esc(nx.k==='unit'?nx.u.t:nx.t)}</button>`:''}</div></div>`;
+}
+
+function sunQuiz(){
+  const qs=shuf(SUN).slice(0,10).map(([n,en])=>{const c=n[0],vow='aeiou'.includes(c),sun=SL.includes(c);
+    const right=vow?'l-'+n:sun?'i'+c+'-'+n:'il-'+n;
+    const opts=vow?['l-'+n,'il-'+n,'lil-'+n]:['il-'+n,'i'+c+'-'+n,'l-'+n];
+    const w={mt:right,en:'the '+en,p:vow?'starts with a vowel → l-':sun?c+' is a sun letter':c+' is a moon letter → il-',u:'sun',alt:[]};
+    return{w,ty:'en2mt',opts:shuf(opts).map(o=>o===right?w:{mt:o})};
+  });
+  L={mode:'quiz',u:null,title:'Sun letter drill',qs,i:0,score:0,ans:null,xp0:S.xp,sun:true,miss:[]};view='lesson';render();scrollTo(0,0);
+}
+
+function render(){
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===view));
+  const app=$('#app');
+  app.innerHTML=view==='review'?vReview():view==='alphabet'?vAbc():view==='sun-letters'?vSun():view==='lesson'?vLesson():vPath();
+  stats();
+  if(view==='review'&&$('#bkOut'))$('#bkOut').value=bkCode();
+  if(view==='lesson'&&L.mode==='quiz'&&!L.ans&&L.qs[L.i].ty==='type')$('#tin')?.focus();
+  if(view==='lesson'&&L.mode==='quiz'&&S.auto!==false&&L.said!==L.i+(L.ans?'a':'q')){const q=L.qs[L.i];if(L.ans||q.ty==='mt2en'){L.said=L.i+(L.ans?'a':'q');say(q.w.mt)}}
+}
+
+function answer(res,extra){
+  const q=L.qs[L.i];L.ans=Object.assign({},res,extra);
+  if(res.ok)L.score++;else if(!L.sun)L.miss.push({w:q.w,v:extra?.v||''});
+  if(L.sun){if(res.ok)S.xp+=5;tick();save()}else grade(q.w,res.ok?(L.hint?'hint':'ok'):'no');
+  render();$('#next')?.focus();
+}
+function finish(){
+  L.mode='end';const pc=Math.round(L.score/L.qs.length*100);
+  if(L.u&&pc>=80)S.done[L.u.id]=1;
+  if(L.ex){const r=S.ex[L.ex.id]||{b:0,p:0};r.b=Math.max(r.b,pc);if(pc>=80)r.p=1;S.ex[L.ex.id]=r}
+  save();render();scrollTo(0,0);
+}
+function goItem(o){if(!o)return;o.k==='unit'?startLearn(o.u.id):startExam(o.id)}
+
+const bkCode=()=>btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+const bkMsg=m=>{const e=$('#bkMsg');if(e)e.textContent=m};
+function go(){const h=location.hash.slice(1);view=['path','review','alphabet','sun-letters'].includes(h)?h:'path';L=null;render();scrollTo(0,0)}
+addEventListener('hashchange',go);
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,.flash');if(!t)return;
+  if(t.dataset.say!==undefined){say(t.dataset.say);if(!t.classList.contains('lt'))return}
+  if(t.dataset.learn){startLearn(t.dataset.learn);return}
+  if(t.dataset.quiz){const u=UB[t.dataset.quiz];buildQuiz(ALL.filter(w=>w.u===u.id),{u,title:u.t+' quiz'});return}
+  if(t.dataset.exam){startExam(t.dataset.exam);return}
+  if(t.id==='goRev'){buildQuiz(dueList(),{title:'Review',written:true,n:20});return}
+  if(t.id==='goMiss'){buildQuiz(ALL.filter(w=>S.k[w.mt]&&S.k[w.mt].b===0),{title:'Mistakes practice',written:true,n:20});return}
+  if(t.id==='goMix'){buildQuiz(ALL.filter(w=>S.k[w.mt]&&w.u!=='sounds'),{title:'Random written practice',written:true,n:20});return}
+  if(t.id==='goSun'){sunQuiz();return}
+  if(t.id==='bkCopy'){const o=$('#bkOut');o.value=bkCode();o.select();try{navigator.clipboard.writeText(o.value).then(()=>bkMsg('Copied. Paste it into Notes to keep it safe.'),()=>bkMsg('Select the code above and copy it.'))}catch(err){bkMsg('Select the code above and copy it.')}return}
+  if(t.id==='bkRestore'){const v=$('#bkIn').value.trim();if(!v){bkMsg('Paste a code first.');return}
+    if(t.dataset.sure!=='1'){t.dataset.sure='1';t.textContent='Tap again to replace progress on this device';return}
+    try{const o=JSON.parse(decodeURIComponent(escape(atob(v.replace(/\s/g,'')))));if(!o||typeof o.k!=='object')throw 0;S=Object.assign(def(),o);if(!S.ex)S.ex={};save();render();bkMsg('Progress restored.')}catch(err){t.dataset.sure='';t.textContent='Restore progress';bkMsg('That code did not work. Check you copied all of it.')}return}
+  if(t.id==='quit'){if(location.hash.slice(1)==='path'||!location.hash){go()}else location.hash='path';return}
+  if(t.id==='spd'){S.slow=!S.slow;save();audioBar();say('Bil-mod');return}
+  if(t.id==='auto'){S.auto=S.auto===false;save();audioBar();return}
+  if(view!=='lesson')return;
+  if(t.id==='flip'||t.id==='flip2'){L.flip=!L.flip;render();if(L.flip&&S.auto!==false)say(L.q[L.i].mt);return}
+  if(t.id==='skipq'){L.q.forEach(w=>{if(!learned(w)){S.k[w.mt]={b:1,d:today()+1}}});save();buildQuiz(ALL.filter(x=>x.u===L.u.id),{u:L.u,title:L.u.t+' quiz'});return}
+  if(t.id==='got'||t.id==='again'){
+    const w=L.q[L.i];
+    if(t.id==='got'){if(!learned(w)){S.k[w.mt]={b:1,d:today()+1};S.xp+=5;tick();save()}}
+    else if(!L.again.has(w.mt)){L.again.add(w.mt);L.q.push(w)}
+    L.i++;L.flip=false;
+    if(L.i>=L.q.length){buildQuiz(ALL.filter(x=>x.u===L.u.id),{u:L.u,title:L.u.t+' quiz'})}else render();
+    return}
+  if(t.dataset.o!==undefined&&!L.ans){const q=L.qs[L.i],i=+t.dataset.o;answer({ok:q.opts[i]===q.w},{pick:i});return}
+  if(t.dataset.k){const inp=$('#tin');const s=inp.selectionStart??inp.value.length;inp.value=inp.value.slice(0,s)+t.dataset.k+inp.value.slice(inp.selectionEnd??s);inp.focus();inp.selectionStart=inp.selectionEnd=s+t.dataset.k.length;return}
+  if(t.id==='hintb'){const v=$('#tin').value;L.hint=(L.hint||0)+1;render();$('#tin').value=v;return}
+  if(t.id==='idk'&&!L.ans){answer({ok:false,note:'Here is the answer'},{v:''});return}
+  if(t.id==='next'){L.i++;L.ans=null;L.hint=0;if(L.i>=L.qs.length)finish();else render();return}
+  if(t.id==='retry'){if(L.ex)startExam(L.ex.id);else buildQuiz(ALL.filter(w=>w.u===L.u.id),{u:L.u,title:L.u.t+' quiz'});return}
+  if(t.id==='goNext'){goItem(nextItem());return}
+});
+document.addEventListener('change',e=>{if(e.target.id==='vsel'){S.vn=e.target.value;save();pickVoice();say('Bonġu')}});
+document.addEventListener('submit',e=>{
+  e.preventDefault();if(view!=='lesson'||L.ans)return;
+  const v=$('#tin').value,w=L.qs[L.i].w;if(!v.trim())return;
+  answer(check(v,w,L.exam),{v});
+});
+document.addEventListener('keydown',e=>{
+  if(view!=='lesson'||!L||e.target.tagName==='INPUT')return;
+  if(L.mode==='quiz'&&!L.ans&&/^[1-4]$/.test(e.key)){document.querySelector(`[data-o="${+e.key-1}"]`)?.click()}
+  if(L.mode==='cards'&&(e.key===' '||e.key==='Enter')&&(e.target.id==='flip'||e.target===document.body)){e.preventDefault();$('#flip')?.click()}
+});
+['pointerdown','mousedown'].forEach(n=>document.addEventListener(n,e=>{if(e.target.closest('[data-k]'))e.preventDefault()}));
+document.addEventListener('focusin',e=>{if(e.target.id==='tin')setTimeout(()=>e.target.scrollIntoView({block:'center'}),300)});
+go();
+}
+</script>
+</body>
+</html>
